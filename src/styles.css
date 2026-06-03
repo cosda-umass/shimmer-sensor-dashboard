@@ -5,16 +5,57 @@
 
 
 :root {
-  --amplify-colors-primary-40: hsl(190, 95%, 30%);
-  --amplify-colors-primary-80: hsl(190, 70%, 70%);
-  --amplify-colors-primary-100: hsl(190, 75%, 95%);
-  --amplify-colors-blue-40: hsl(190, 95%, 30%);
-  --amplify-colors-blue-80: hsl(190, 70%, 70%);
-  --amplify-colors-blue-100: hsl(190, 75%, 95%);
+  --cosda-primary: hsl(25, 95%, 42%);
+  --cosda-primary-dark: hsl(25, 95%, 35%);
+  --cosda-primary-light: hsl(25, 75%, 95%);
+  --amplify-colors-primary-40: hsl(25, 95%, 42%);
+  --amplify-colors-primary-80: hsl(25, 70%, 70%);
+  --amplify-colors-primary-100: hsl(25, 75%, 95%);
+  --amplify-colors-blue-40: hsl(25, 95%, 42%);
+  --amplify-colors-blue-80: hsl(25, 70%, 70%);
+  --amplify-colors-blue-100: hsl(25, 75%, 95%);
   --amplify-fonts-default-static: 'Inter', 'Segoe UI', Arial, sans-serif;
   --amplify-fonts-default-variable: 'Inter', 'Segoe UI', Arial, sans-serif;
-  --amplify-colors-font-primary: hsl(190, 95%, 30%);
+  --amplify-colors-font-primary: hsl(25, 95%, 42%);
   --amplify-colors-font-secondary: #333;
+}
+
+.cosda-brand-gradient {
+  background-image: linear-gradient(to right, var(--cosda-primary), var(--cosda-primary-dark));
+}
+
+.cosda-brand-text {
+  color: var(--cosda-primary);
+}
+
+.cosda-brand-bg-soft {
+  background-color: color-mix(in srgb, var(--cosda-primary) 12%, transparent);
+}
+
+.hover\:cosda-brand-text:hover {
+  color: var(--cosda-primary);
+}
+
+/* Amplify Authenticator — orange primary (COSDA 2) */
+amplify-authenticator .amplify-button--primary,
+amplify-authenticator button[type="submit"].amplify-button {
+  background-color: var(--cosda-primary) !important;
+  border-color: var(--cosda-primary-dark) !important;
+}
+
+amplify-authenticator .amplify-button--primary:hover,
+amplify-authenticator button[type="submit"].amplify-button:hover {
+  background-color: var(--cosda-primary-dark) !important;
+}
+
+amplify-authenticator .amplify-tabs__item[data-state="active"] {
+  border-color: var(--cosda-primary) !important;
+  color: var(--cosda-primary) !important;
+}
+
+amplify-authenticator a,
+amplify-authenticator .amplify-link {
+  color: var(--cosda-primary) !important;
 }
 
 body, html {
@@ -83,10 +124,10 @@ p, .amplify-font-weights-bold {
 
 @keyframes pulse-glow {
   0%, 100% {
-    box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+    box-shadow: 0 0 5px rgba(234, 88, 12, 0.45);
   }
   50% {
-    box-shadow: 0 0 20px rgba(59, 130, 246, 0.8);
+    box-shadow: 0 0 20px rgba(234, 88, 12, 0.75);
   }
 }
 
@@ -132,12 +173,12 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: hsl(190, 95%, 30%);
+  background: var(--cosda-primary);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(190, 95%, 25%);
+  background: var(--cosda-primary-dark);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -151,12 +192,12 @@ html {
     --amplify-colors-neutral-100: hsl(210, 5%, 98%);
     --amplify-colors-black: #fff;
     --amplify-colors-white: #000;
-    --amplify-colors-primary-40: hsl(190, 95%, 30%);
-    --amplify-colors-primary-80: hsl(190, 70%, 70%);
-    --amplify-colors-primary-100: hsl(190, 75%, 95%);
-    --amplify-colors-blue-40: hsl(190, 95%, 30%);
-    --amplify-colors-blue-80: hsl(190, 70%, 70%);
-    --amplify-colors-blue-100: hsl(190, 75%, 95%);
+    --amplify-colors-primary-40: hsl(25, 95%, 42%);
+    --amplify-colors-primary-80: hsl(25, 70%, 70%);
+    --amplify-colors-primary-100: hsl(25, 75%, 95%);
+    --amplify-colors-blue-40: hsl(25, 95%, 42%);
+    --amplify-colors-blue-80: hsl(25, 70%, 70%);
+    --amplify-colors-blue-100: hsl(25, 75%, 95%);
     /* Add more overrides as needed for your theme */
   }
 }

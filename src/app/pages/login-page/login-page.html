@@ -3,7 +3,7 @@
   
   <!-- Background Elements -->
   <div class="absolute inset-0 overflow-hidden">
-    <div class="absolute -top-40 -right-40 w-80 h-80 bg-[hsl(190,95%,30%)] opacity-10 rounded-full blur-3xl animate-float"></div>
+    <div class="absolute -top-40 -right-40 w-80 h-80 cosda-brand-bg-soft rounded-full blur-3xl animate-float"></div>
     <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-yellow-400 opacity-10 rounded-full blur-3xl animate-float-delayed"></div>
     <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-purple-400 opacity-5 rounded-full blur-3xl animate-float-slow"></div>
   </div>
@@ -14,14 +14,14 @@
       
       <!-- Logo and Branding -->
       <div class="text-center animate-slide-up">
-        <div class="mx-auto w-20 h-20 bg-gradient-to-br from-[hsl(190,95%,30%)] to-[hsl(190,95%,25%)] rounded-2xl flex items-center justify-center mb-6 shadow-lg animate-pulse-glow">
+        <div class="mx-auto w-20 h-20 cosda-brand-gradient rounded-2xl flex items-center justify-center mb-6 shadow-lg animate-pulse-glow">
           <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
           </svg>
         </div>
         
         <h1 *ngIf="!isAuthenticated" class="text-4xl font-bold text-gray-900 mb-2">
-          Welcome to <span class="text-[hsl(190,95%,30%)]">Configurable Open Source system for Data Acquisition - COSDA</span>
+          Welcome to <span class="cosda-brand-text">COSDA 2</span>
         </h1>
         <p *ngIf="!isAuthenticated" class="text-xl text-gray-600 mb-8">
           Your intelligent sensor dashboard
@@ -36,7 +36,7 @@
             <!-- Left Side - Branding -->
             
             <div class="text-center lg:text-left">
-              <h2 class="text-4xl lg:text-5xl font-bold text-[hsl(190,95%,30%)] mb-6">COSDA</h2>
+              <h2 class="text-4xl lg:text-5xl font-bold cosda-brand-text mb-6">COSDA 2</h2>
               <p class="text-xl text-gray-600 mb-8 leading-relaxed">Access your dashboard with secure authentication and real-time patient monitoring capabilities</p>
               
               <!-- Feature Highlights -->
