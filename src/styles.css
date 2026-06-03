@@ -74,6 +74,19 @@ p, .amplify-font-weights-bold {
   font-weight: 600;
 }
 
+/* Hero banners: global h1/p orange/gray overrides inherited text-white */
+section.text-white h1,
+section.text-white h2,
+.cosda-brand-gradient h1,
+.cosda-brand-gradient h2 {
+  color: #ffffff;
+}
+
+section.text-white p,
+.cosda-brand-gradient p {
+  color: rgba(255, 255, 255, 0.92);
+}
+
 /* Custom Animations */
 @keyframes fade-in {
   from {
